@@ -51,7 +51,8 @@ export default function Home() {
     };
 
     return (
-        <div className="animate-[searchSlide_4s_cubic-bezier(0.16,1,0.3,1)_0.3s_both]">
+       <div >
+         <div className="animate-[searchSlide_4s_cubic-bezier(0.16,1,0.3,1)_0.3s_both] ">
             <SearchBox onSearch={handleSearch} />
             {(loading || searchResult) && (
                 <ResultDisplay
@@ -62,5 +63,6 @@ export default function Home() {
             {/*<About /> */}
 
         </div>
+       </div>
     );
 }

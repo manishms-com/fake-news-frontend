@@ -36,8 +36,8 @@ function LandingPage({ onComplete }) {
       <div
         className="
           pointer-events-none absolute inset-0
-          bg-[linear-gradient(rgba(139,92,246,0.12)_1px,transparent_1px),linear-gradient(90deg,rgba(139,92,246,0.12)_1px,transparent_1px)]
           bg-size-[40px_40px]
+          bg-black/40
         "
       />
 
@@ -45,7 +45,6 @@ function LandingPage({ onComplete }) {
       <div
         className="
           pointer-events-none absolute inset-0
-          bg-[radial-gradient(ellipse_at_center,rgba(91,33,182,0.18)_0%,transparent_65%)]
         "
       />
 
@@ -57,10 +56,10 @@ function LandingPage({ onComplete }) {
       <div className="relative z-10 flex w-full max-w-lg flex-col items-center px-6 text-center">
         {/* Logo */}
         <div className="animate-[introLogo_1s_cubic-bezier(0.16,1,0.3,1)_both]">
-          <h1 className="text-5xl font-extrabold tracking-tight sm:text-7xl">
+          <h1 className="text-9xl font-landing_text  tracking-tight sm:text-7xl">
             Fake
             <span className="bg-linear-to-r from-violet-400 to-pink-400 bg-clip-text text-transparent">
-              News
+              News Detection
             </span>
           </h1>
         </div>
@@ -70,7 +69,7 @@ function LandingPage({ onComplete }) {
           className="
             mt-5
             animate-[introText_0.8s_ease-out_0.3s_both]
-            text-sm font-medium tracking-[0.2em]
+            text-sm font-landing_text tracking-[0.2em]
             text-slate-300 sm:text-base
           "
         >
@@ -91,7 +90,7 @@ function LandingPage({ onComplete }) {
         </div>
 
         {/* Loading text */}
-        <p className="mt-4 text-xs tracking-[0.25em] text-slate-400">
+        <p className="mt-4 text-xs  tracking-[0.25em] text-slate-400">
           Site Loading.......
         </p>
       </div>

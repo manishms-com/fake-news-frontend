@@ -1,15 +1,17 @@
 @import url('https://fonts.googleapis.com/css2?family=Isometra&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Syne:wght@400..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&display=swap');
 @import "tailwindcss";
 
 @custom-variant dark (&:where(.dark, .dark *));
 
 @theme {
   --font-logo: "Isometra", sans-serif;
+  --font-landing_text: "Lobster Two", cursive;
 }
 
 @utility glass-panel {
-  @apply backdrop-blur-lg border border-white/5 rounded-2xl shadow-2xl;
+  @apply backdrop-blur-xl border border-white/10 rounded-2xl shadow-2xl bg-white/30 dark:bg-black/10 dark:border-black/30;
 }
 
 @utility analysis-result-box {

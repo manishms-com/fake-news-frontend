@@ -86,8 +86,7 @@ function Navbar() {
                             className="
                                 rounded-xl
                                 px-3 py-2 lg:px-4
-                                font-logo font-medium
-                                text-sm lg:text-base
+                                font-landing_text text-2xl 
                                 text-slate-700
                                 transition-all duration-300 ease-out
                                 hover:-translate-y-0.5

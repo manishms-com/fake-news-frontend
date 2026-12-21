@@ -62,8 +62,10 @@ export default function SearchBox({ onSearch }) {
                         px-6
                         py-3
                         m-2
-                        text-white
-                        placeholder:text-white
+                        text-black
+                        dark:text-white
+                        placeholder:text-black
+                        dark:placeholder:text-white/80
                         outline-none
                         backdrop-blur-md
                         transition

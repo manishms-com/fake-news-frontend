@@ -54,10 +54,11 @@ function ResultsPage() {
                             uppercase
                             leading-relaxed
                             text-center
-                            text-white
+                            text-black
                             wrap-break-words
                             sm:text-right
                             sm:text-base
+                            dark:text-amber-50
                         "
                     >
                         Showing results for:
@@ -65,14 +66,13 @@ function ResultsPage() {
                             className="
                                 mt-1
                                 block
-                                bg-linear-to-r
-                                from-amber-300
-                                via-pink-300
-                                to-violet-300
+                                bg-black/60
+                                dark:text-white/80
                                 bg-clip-text
                                 text-transparent
                                 normal-case
                                 wrap-break-words
+
                             "
                         >
                             {searchQuery}

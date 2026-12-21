@@ -102,9 +102,10 @@ function ResultDisplay({ data, loading }) {
                         font-bold
                         uppercase
                         tracking-[0.25em]
-                        text-gray-700
+                        text-black
                         sm:text-base
-                        font-logo">
+                        font-logo
+                        dark:text-white">
                     Analysis Result
                 </h2>
             </div>
@@ -114,24 +115,25 @@ function ResultDisplay({ data, loading }) {
                     <h4 className="text-sm
                         font-bold
                         uppercase
-                        text-gray-700
+                        text-black/70
+                        dark:text-white/70
                         sm:text-base">
                         Evidence Distribution
                     </h4>
 
                     <div className="analysis-result-box ">
-                        <span className="text-violet-200">Supporting Score</span>
-                        <span className="text-violet-200">{supporting_score.toFixed(2)}</span>
+                        <span className="text-black dark:text-white">Supporting Score</span>
+                        <span className="text-black dark:text-white">{supporting_score.toFixed(2)}</span>
                     </div>
 
                     <div className="analysis-result-box">
-                        <span className="text-violet-200">Neutral Score</span>
-                        <span className="text-violet-200">{neutral_score.toFixed(2)}</span>
+                        <span className="text-black dark:text-white">Neutral Score</span>
+                        <span className="text-black dark:text-white">{neutral_score.toFixed(2)}</span>
                     </div>
 
                     <div className="analysis-result-box">
-                        <span className="text-violet-200">Contradicting Score</span>
-                        <span className="text-violet-200">{contradicting_score.toFixed(2)}</span>
+                        <span className="text-black dark:text-white">Contradicting Score</span>
+                        <span className="text-black dark:text-white">{contradicting_score.toFixed(2)}</span>
                     </div>
                 </div>
 
@@ -152,7 +154,8 @@ function ResultDisplay({ data, loading }) {
                         font-bold
                         uppercase
                         tracking-[0.25em]
-                        text-gray-700
+                        text-black
+                        dark:text-white
                         sm:text-base">
                         Analysis Sources
                     </h2>
@@ -203,7 +206,7 @@ function ResultDisplay({ data, loading }) {
 
 
                                 <div className="flex justify-between">
-                                    <strong className="">
+                                    <strong className="text-black dark:text-white/40">
                                         {item.result.title}
                                     </strong>
                                     <Button
@@ -214,7 +217,7 @@ function ResultDisplay({ data, loading }) {
                                     </Button>
 
                                 </div>
-                                <div className="flex justify-end"><small className="">
+                                <div className="flex justify-end"><small className="text-black/70 dark:text-white/70">
                                     Relationship: {item.relationship}
                                 </small></div>
                             </li>
