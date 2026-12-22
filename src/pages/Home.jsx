@@ -4,11 +4,9 @@ import SearchBox from "../sections/searchBox";
 import About from "./About"
 import ResultDisplay from "../sections/resultDisplay";
 import { useNavigate } from "react-router-dom";
-import mockData from "../mockdata";
 
 
-axios.defaults.baseURL = import.meta.env.backend_url;
-
+axios.defaults.baseURL = import.meta.env.VITE_BACKEND_URL;
 
 
 export default function Home() {
@@ -21,18 +19,16 @@ export default function Home() {
             setLoading(true);
             console.log("Searching for:", query);
 
-            {/* 
-                const response = await axios.post("/check", {
-                 claim: query
-             });
+            const response = await axios.post("/check", {
+                claim: query
+            });
 
-             console.log("API Response:", response.data);
+            console.log("API Response:", response.data);
 
-             const result = response.data?.data || response.data;
+            const result = response.data?.data || response.data;
 
-            */}
-            const result = mockData;
-            await new Promise((resolve) => setTimeout(resolve, 8000));
+
+
 
             setSearchResult(result);
 
@@ -51,18 +47,18 @@ export default function Home() {
     };
 
     return (
-       <div >
-         <div className="animate-[searchSlide_4s_cubic-bezier(0.16,1,0.3,1)_0.3s_both] ">
-            <SearchBox onSearch={handleSearch} />
-            {(loading || searchResult) && (
-                <ResultDisplay
-                    data={searchResult}
-                    loading={loading}
-                />
-            )}
-            {/*<About /> */}
+        <div >
+            <div className="animate-[searchSlide_4s_cubic-bezier(0.16,1,0.3,1)_0.3s_both] ">
+                <SearchBox onSearch={handleSearch} />
+                {(loading || searchResult) && (
+                    <ResultDisplay
+                        data={searchResult}
+                        loading={loading}
+                    />
+                )}
+                <About />
 
+            </div>
         </div>
-       </div>
     );
 }

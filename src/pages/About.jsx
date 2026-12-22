@@ -45,20 +45,20 @@ const features = [
 
 export default function About() {
     return (
-        <div className="mx-auto w-full max-w-7xl px-4 pb-16 pt-6 sm:px-6 lg:px-8">
+        <div className="mx-auto w-full max-w-7xl px-4 pb-16 pt-2 sm:px-6 lg:px-8">
 
 
             <section className="py-14 sm:py-20">
                 <div className="mb-8 flex flex-col gap-4 sm:mb-10 sm:flex-row sm:items-end sm:justify-between">
                     <div>
-                        <p className="text-xs font-semibold uppercase tracking-[0.22em] text-violet-800">
+                        <p className="text-xs font-semibold uppercase tracking-[0.22em] text-violet-800 dark:text-white">
                             What guides us
                         </p>
-                        <h2 className="mt-3 text-3xl font-semibold tracking-tight text-slate-900 sm:text-4xl">
+                        <h2 className="mt-3 text-3xl font-semibold tracking-tight text-slate-900 sm:text-4xl dark:text-white/50">
                             Better tools for a noisy world.
                         </h2>
                     </div>
-                    <p className="max-w-md text-sm leading-7 text-slate-700 sm:text-base">
+                    <p className="max-w-md text-sm leading-7 text-slate-700 sm:text-base dark:text-white/50">
                         Four simple principles shape how we help you make sense
                         of what you read.
                     </p>
@@ -68,24 +68,28 @@ export default function About() {
                     {features.map(({ number, icon: Icon, title, description, accent }) => (
                         <article
                             key={number}
-                            className="group relative overflow-hidden rounded-3xl border border-white/50 bg-white/25 p-6 shadow-lg shadow-slate-900/5 backdrop-blur-xl transition duration-300 hover:-translate-y-1 hover:bg-white/40 hover:shadow-xl hover:shadow-slate-900/10 sm:p-7"
+                            className="group relative overflow-hidden rounded-3xl border border-white/50 bg-white/25 p-6 shadow-lg shadow-slate-900/5 backdrop-blur-xl 
+                            transition duration-300 hover:-translate-y-1 hover:bg-white/40 hover:shadow-xl hover:shadow-slate-900/10 sm:p-7
+                            dark:border-black/50 dark:bg-black/50"
                         >
                             <div
                                 aria-hidden="true"
-                                className={`absolute -right-10 -top-10 h-36 w-36 rounded-full bg-linear-to-br ${accent} blur-2xl transition duration-300 group-hover:scale-125`}
+                                className={`absolute -right-10 -top-10 h-36 w-36 rounded-full bg-linear-to-br ${accent} blur-2xl 
+                                transition duration-300 group-hover:scale-125`}
                             />
                             <div className="relative flex items-center justify-between">
-                                <div className="flex h-12 w-12 items-center justify-center rounded-2xl border border-white/60 bg-white/50 text-xl text-violet-800 shadow-sm">
+                                <div className="flex h-12 w-12 items-center justify-center rounded-2xl border border-white/60 bg-white/50 text-xl
+                                 text-violet-800 shadow-sm">
                                     <Icon aria-hidden="true" />
                                 </div>
-                                <span className="font-mono text-xs tracking-widest text-slate-500">
+                                <span className="font-mono text-xs tracking-widest text-slate-500 dark:text-white/50">
                                     {number}
                                 </span>
                             </div>
-                            <h3 className="relative mt-8 text-lg font-semibold text-slate-900">
+                            <h3 className="relative mt-8 text-lg font-semibold text-slate-900 dark:text-white/50">
                                 {title}
                             </h3>
-                            <p className="relative mt-3 text-sm leading-7 text-slate-700">
+                            <p className="relative mt-3 text-sm leading-7 text-slate-700 dark:text-white/50">
                                 {description}
                             </p>
                         </article>
@@ -93,23 +97,7 @@ export default function About() {
                 </div>
             </section>
 
-            <section className="glass-panel flex flex-col gap-5 px-6 py-7 sm:flex-row sm:items-center sm:justify-between sm:px-8">
-                <div>
-                    <p className="text-lg font-semibold text-slate-900">
-                        Stay curious. Check the context.
-                    </p>
-                    <p className="mt-1 text-sm leading-6 text-slate-700">
-                        Start with a claim and take a closer look.
-                    </p>
-                </div>
-                <Link
-                    to="/"
-                    className="inline-flex w-fit items-center gap-2 rounded-xl border border-white/60 bg-white/40 px-4 py-3 text-sm font-semibold text-slate-800 transition hover:bg-white/70  focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-violet-700"
-                >
-                    Explore the checker
-                    <FiArrowUpRight aria-hidden="true" />
-                </Link>
-            </section>
+         
         </div>
     );
 }

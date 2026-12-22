@@ -13,12 +13,7 @@ const navLinks = [
         id: 2,
         name: "About",
         to: "/about",
-    },
-    {
-        id: 3,
-        name: "How It Works",
-        to: "/how-it-works",
-    },
+    }
 ];
 
 function Navbar() {
